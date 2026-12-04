@@ -1,8 +1,8 @@
-
+<div align="center">
 
 # Lester Lance Bermas
 
-### Lead Software Developer
+### Software Engineer
 
 I build user-focused software and production-ready systems. My work centers on frontend engineering, product development, API integration, and the infrastructure that keeps applications reliable and scalable.
 
@@ -16,7 +16,7 @@ I build user-focused software and production-ready systems. My work centers on f
 
 ## About
 
-- **Lead Software Developer** working across product engineering, frontend development, and application delivery.
+- **Software Engineer** working across product engineering, frontend development, and application delivery; Lead Developer of the OpenCI project.
 - **Frontend-focused engineer** experienced in building responsive, maintainable interfaces with Next.js, React, TypeScript, and modern UI tooling.
 - **Product engineering experience** developing business applications, operational dashboards, data-heavy interfaces, and workflows used by real teams.
 - **Full-stack collaboration** connecting frontend applications to APIs, real-time services, databases, and backend systems.
@@ -200,8 +200,3 @@ I’m interested in building reliable products, improving engineering workflows,
 [![GitHub](https://img.shields.io/badge/Explore_My_GitHub-LanzeG-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LanzeG)
 
 </div>
-'''
-
-out = Path("/mnt/data/Lester_Lance_Bermas_Tech_Skills.md")
-out.write_text(content, encoding="utf-8")
-print(f"Created: {out} ({len(content.splitlines())} lines)")
