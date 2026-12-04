@@ -1,6 +1,4 @@
-from pathlib import Path
 
-content = r'''<div align="center">
 
 # Lester Lance Bermas
 
