@@ -2,7 +2,7 @@
 
 # Lester Lance Bermas
 
-### Lead Software Developer · Frontend & Product Engineering · Full-Stack Systems
+### Lead Software Developer
 
 I build user-focused software and production-ready systems. My work centers on frontend engineering, product development, API integration, and the infrastructure that keeps applications reliable and scalable.
 
