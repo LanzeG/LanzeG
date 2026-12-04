@@ -136,12 +136,15 @@ Contribute to the development and ongoing improvement of a business platform tha
 
 **Frontend Engineering · Python · FastAPI · PostgreSQL · Redis · ClickHouse · Docker**
 
-Work across application and backend development workflows for a communication platform designed to support large-scale campaign operations.
+Developed platform features and workflow improvements for a communication and campaign system, covering messaging, agent operations, segment management, and large-scale processing.
 
-- Develop and maintain frontend application features.
-- Work with API-driven workflows and data-heavy interfaces.
-- Investigate backend services, database behavior, and containerized environments.
-- Consider performance and scalability when working with large datasets and operational workflows.
+- **Message Center:** Built messaging functionality for centralized communication workflows.
+- **AI Suggestion Messages:** Implemented AI-assisted message suggestion capabilities.
+- **Agent Management:** Developed features for managing agents and their operational workflows.
+- **Automatic Account Rerouting:** Implemented account rerouting to agents as operational assignments change.
+- **Dynamic Segment Export:** Developed flexible export functionality for segments.
+- **Large-Scale Process Optimization:** Improved resource-intensive workflows to support more efficient processing.
+- **Dynamic Email Footer & Signature:** Added configurable email footers and signatures for outgoing messages.
 
 ### Personal Portfolio & Engineering Projects
 
